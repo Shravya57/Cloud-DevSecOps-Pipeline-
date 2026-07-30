@@ -33,7 +33,7 @@ This project demonstrates a complete DevSecOps CI/CD pipeline for deploying a Ne
 
 ## My Responsibilities
 
-- Configured Jenkins pipeline
+- Configured Jenkins pipelines
 - Integrated SonarQube for code analysis
 - Configured Dependency Check
 - Performed Docker image scanning using Trivy
